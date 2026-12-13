@@ -1,0 +1,53 @@
+- generic [ref=f1e5]:
+  - generic [ref=f1e6] [cursor=pointer]
+  - generic [ref=f1e7]:
+    - navigation [ref=f1e8]:
+      - generic [ref=f1e9]:
+        - link "Close" [ref=f1e10] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=f1e15]: Cyclos
+        - link "Logout" [ref=f1e17] [cursor=pointer]:
+          - /url: "#"
+    - generic [ref=f1e22]:
+      - link "Home" [ref=f1e24] [cursor=pointer]:
+        - /url: /ui/
+      - generic [ref=f1e30]:
+        - generic [ref=f1e31]: Information
+        - generic [ref=f1e32]:
+          - link "About Cyclos" [ref=f1e33] [cursor=pointer]:
+            - /url: /ui/page/about
+          - link "Example full width" [ref=f1e39] [cursor=pointer]:
+            - /url: /ui/page/guests
+          - link "Contact form" [ref=f1e45] [cursor=pointer]:
+            - /url: /ui/page/contact
+          - link "Help" [ref=f1e51] [cursor=pointer]:
+            - /url: /ui/help
+      - link "Register" [ref=f1e58] [cursor=pointer]:
+        - /url: /ui/users/registration
+      - link "Login" [ref=f1e65] [cursor=pointer]:
+        - /url: /ui/login
+  - generic [ref=f1e71]:
+    - navigation [ref=f1e73]:
+      - generic [ref=f1e74]:
+        - link "Menu" [ref=f1e75] [cursor=pointer]:
+          - /url: "#"
+        - link "Cyclos" [ref=f1e79] [cursor=pointer]:
+          - /url: /ui/
+        - generic [ref=f1e83]:
+          - link "Help" [ref=f1e84] [cursor=pointer]:
+            - /url: "#"
+          - link "Register" [ref=f1e90] [cursor=pointer]:
+            - /url: /ui/users/registration
+          - link "Login" [ref=f1e96] [cursor=pointer]:
+            - /url: /ui/login
+    - generic [ref=f1e388]:
+      - generic [ref=f1e389]: Login
+      - generic [ref=f1e392]:
+        - generic [ref=f1e393]: "You can login with these credentials: user: demo and password: 1234Or create a new user selecting the Register option above."
+        - textbox "User" [active] [ref=f1e402]
+        - textbox "Password" [ref=f1e410]
+        - button "Submit" [ref=f1e418] [cursor=pointer]
+        - link "Forgot your password or user?" [ref=f1e420] [cursor=pointer]:
+          - /url: /ui/forgot-password
+        - link "Not a user yet? Register here." [ref=f1e421] [cursor=pointer]:
+          - /url: /ui/users/registration

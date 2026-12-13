@@ -1,0 +1,72 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - link "About" [ref=e4] [cursor=pointer]:
+      - /url: https://about.google/?fg=1&utm_source=google-IN&utm_medium=referral&utm_campaign=hp-header
+    - link "Store" [ref=e5] [cursor=pointer]:
+      - /url: https://store.google.com/IN?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=en-IN
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - link "Gmail" [ref=e10] [cursor=pointer]:
+          - /url: https://mail.google.com/mail/
+        - link "Search for Images" [ref=e12] [cursor=pointer]:
+          - /url: https://www.google.com/imghp?hl=en
+          - text: Images
+      - button "Google apps" [ref=e15] [cursor=pointer]
+      - link "Sign in" [ref=e20] [cursor=pointer]:
+        - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e
+  - img "Google" [ref=e23]
+  - search [ref=e31]:
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - status [ref=e36]
+          - alert [ref=e37]
+        - generic [ref=e38]:
+          - button "Add files, tools, and select a model" [ref=e44] [cursor=pointer]
+          - combobox "Search" [active] [ref=e49]
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - button "Search by voice" [ref=e54] [cursor=pointer]
+              - button "Search by image" [ref=e59] [cursor=pointer]
+            - button "AI Mode" [ref=e63] [cursor=pointer]
+      - generic [ref=e72]:
+        - button "Create images" [ref=e73] [cursor=pointer]
+        - button "Ask about files" [ref=e79] [cursor=pointer]
+        - button "Brainstorm" [ref=e84] [cursor=pointer]
+        - button "I'm Feeling Lucky" [ref=e89] [cursor=pointer]
+  - generic [ref=e93]:
+    - text: "Google offered in:"
+    - link "हिन्दी" [ref=e94] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_8afEUkQXC-_kANO-8LUUQc5nvvk%3D&hl=hi&source=homepage&sa=X&ved=2ahUKEwjx_oKXh8aYAxVryzgGHSxQPKoQ2ZgBegQIARAo
+    - link "বাংলা" [ref=e95] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_8afEUkQXC-_kANO-8LUUQc5nvvk%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwjx_oKXh8aYAxVryzgGHSxQPKoQ2ZgBegQIARAp
+    - link "తెలుగు" [ref=e96] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_8afEUkQXC-_kANO-8LUUQc5nvvk%3D&hl=te&source=homepage&sa=X&ved=2ahUKEwjx_oKXh8aYAxVryzgGHSxQPKoQ2ZgBegQIARAq
+    - link "मराठी" [ref=e97] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_8afEUkQXC-_kANO-8LUUQc5nvvk%3D&hl=mr&source=homepage&sa=X&ved=2ahUKEwjx_oKXh8aYAxVryzgGHSxQPKoQ2ZgBegQIARAr
+    - link "தமிழ்" [ref=e98] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_8afEUkQXC-_kANO-8LUUQc5nvvk%3D&hl=ta&source=homepage&sa=X&ved=2ahUKEwjx_oKXh8aYAxVryzgGHSxQPKoQ2ZgBegQIARAs
+    - link "ગુજરાતી" [ref=e99] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_8afEUkQXC-_kANO-8LUUQc5nvvk%3D&hl=gu&source=homepage&sa=X&ved=2ahUKEwjx_oKXh8aYAxVryzgGHSxQPKoQ2ZgBegQIARAt
+    - link "ಕನ್ನಡ" [ref=e100] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_8afEUkQXC-_kANO-8LUUQc5nvvk%3D&hl=kn&source=homepage&sa=X&ved=2ahUKEwjx_oKXh8aYAxVryzgGHSxQPKoQ2ZgBegQIARAu
+    - link "മലയാളം" [ref=e101] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_8afEUkQXC-_kANO-8LUUQc5nvvk%3D&hl=ml&source=homepage&sa=X&ved=2ahUKEwjx_oKXh8aYAxVryzgGHSxQPKoQ2ZgBegQIARAv
+    - link "ਪੰਜਾਬੀ" [ref=e102] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_8afEUkQXC-_kANO-8LUUQc5nvvk%3D&hl=pa&source=homepage&sa=X&ved=2ahUKEwjx_oKXh8aYAxVryzgGHSxQPKoQ2ZgBegQIARAw
+  - contentinfo [ref=e104]:
+    - generic [ref=e105]: India
+    - generic [ref=e106]:
+      - generic [ref=e107]:
+        - link "Advertising" [ref=e108] [cursor=pointer]:
+          - /url: https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1
+        - link "Business" [ref=e109] [cursor=pointer]:
+          - /url: https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1
+        - link "How Search works" [ref=e110] [cursor=pointer]:
+          - /url: https://google.com/search/howsearchworks/?fg=1
+      - generic [ref=e111]:
+        - link "Privacy" [ref=e112] [cursor=pointer]:
+          - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+        - link "Terms" [ref=e113] [cursor=pointer]:
+          - /url: https://policies.google.com/terms?hl=en-IN&fg=1
+        - button "Settings" [ref=e117] [cursor=pointer]

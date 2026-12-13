@@ -1,0 +1,14 @@
+[      59ms] [ERROR] ERROR SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at a.publishData (https://demo.cyclos.org/ui/main.6a1401fce998ea9c.js:1:188566)
+    at https://demo.cyclos.org/ui/main.6a1401fce998ea9c.js:1:188295
+    at S.invoke (https://demo.cyclos.org/ui/polyfills.7376b355574f2e4e.js:1:41803)
+    at Object.onInvoke (https://demo.cyclos.org/ui/main.6a1401fce998ea9c.js:1:882085)
+    at S.invoke (https://demo.cyclos.org/ui/polyfills.7376b355574f2e4e.js:1:41743)
+    at ee.run (https://demo.cyclos.org/ui/polyfills.7376b355574f2e4e.js:1:37147)
+    at Ds.run (https://demo.cyclos.org/ui/main.6a1401fce998ea9c.js:1:882804)
+    at et.P (https://demo.cyclos.org/ui/main.6a1401fce998ea9c.js:1:188281)
+    at P.dispatchEvent (https://demo.cyclos.org/ui/main.6a1401fce998ea9c.js:1:178411) @ https://demo.cyclos.org/ui/main.6a1401fce998ea9c.js:1
+[     561ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://demo.cyclos.org/ui/polyfills.7376b355574f2e4e.js:1
+[     729ms] [ERROR] Failed to load resource: the server responded with a status of 401 (401) @ https://demo.cyclos.org/api/frontend/data?screenSize=desktop:1
+[     837ms] [ERROR] Manifest: Line: 1, column: 1, Syntax error. @ https://demo.cyclos.org/ui/manifest.webmanifest:1
