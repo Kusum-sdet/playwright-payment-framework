@@ -10,14 +10,14 @@ pipeline {
 
         stage('Install Dependencies') {
             steps {
-                sh 'npm ci'
-                sh 'npx playwright install --with-deps chromium'
+                bat 'npm ci'
+                bat 'npx playwright install chromium'
             }
         }
 
         stage('Run Tests') {
             steps {
-                sh 'npx playwright test tests/payment-datadriven.spec.ts --project=chromium --workers=1 --reporter=html'
+                bat 'npx playwright test tests/payment-datadriven.spec.ts --project=chromium --workers=1 --reporter=html'
             }
         }
     }
